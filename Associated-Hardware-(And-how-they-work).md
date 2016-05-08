@@ -1,1 +1,5 @@
-To begin with....
+##Stepper Motor
+
+The stepper motor used in this project was a 5V Small Reduction Stepper Motor. The gear ratio on these motors are dwindled heavily down to allow for more torque. However, this resulted in an incredibly slow motor even at it's highest speed that I could get it to operate it at. This stepper motor also has to be operated with a darlington array that allows the 4 individual coils to be sent HIGH in sequential order, which turns the stepper motor one "step". I activated this stepper motor with a push button that resulted in it moving a random number of degrees based on when the button is pushed. Since the arduino random function only results in one consistent number per run, and the random seed function only does the noise of an analog pin, that resulting number was very consistent or similar. So, I created a timer loop that would count how long between button pushes, and the motor would spin based on how long the button was LOW, which allowed for a random degrees the motor would turn. 
+
+##Adafruit FX Sound Board 16MB
